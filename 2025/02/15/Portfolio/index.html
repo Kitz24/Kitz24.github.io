@@ -1,0 +1,812 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="keywords" content="Hexo Theme Redefine">
+    
+    <meta name="author" content="K1tz">
+    <!-- preconnect -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    
+    <!--- Seo Part-->
+    
+    <link rel="canonical" href="https://kitz24.github.io/2025/02/15/portfolio/"/>
+    <meta name="robots" content="index,follow">
+    <meta name="googlebot" content="index,follow">
+    <meta name="revisit-after" content="1 days">
+    
+    
+    
+        
+        <meta name="description" content="Hexo Theme Redefine, Redefine Your Hexo Journey.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="TUCTF 2024 | Silly Cloud">
+<meta property="og:url" content="https://kitz24.github.io/2025/02/15/Portfolio/index.html">
+<meta property="og:site_name" content="Kitz Blog">
+<meta property="og:description" content="Hexo Theme Redefine, Redefine Your Hexo Journey.">
+<meta property="og:locale" content="en_US">
+<meta property="og:image" content="https://kitz24.github.io/images/redefine-og.webp">
+<meta property="article:published_time" content="2025-02-15T10:34:57.000Z">
+<meta property="article:modified_time" content="2025-02-23T15:59:46.478Z">
+<meta property="article:author" content="Krishna">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:image" content="https://kitz24.github.io/images/redefine-og.webp">
+    
+    
+    <!--- Icon Part-->
+    <link rel="icon" type="image/png" href="/image/fav.jpg" sizes="192x192">
+    <link rel="apple-touch-icon" sizes="180x180" href="/image/fav.jpg">
+    <meta name="theme-color" content="#cc99ff">
+    <link rel="shortcut icon" href="/image/fav.jpg">
+    <!--- Page Info-->
+    
+    <title>
+        
+            TUCTF 2024 | Silly Cloud | K1tz Blog
+        
+    </title>
+
+    
+<link rel="stylesheet" href="/fonts/Chillax/chillax.css">
+
+
+    <!--- Inject Part-->
+    
+
+    
+<link rel="stylesheet" href="/css/style.css">
+
+
+    
+        
+<link rel="stylesheet" href="/css/build/tailwind.css">
+
+    
+
+    
+<link rel="stylesheet" href="/fonts/GeistMono/geist-mono.css">
+
+    
+<link rel="stylesheet" href="/fonts/Geist/geist.css">
+
+    <!--- Font Part-->
+    
+    
+    
+    
+    
+    
+        
+<script src="/js/build/libs/anime.min.js"></script>
+
+    
+
+    <script id="hexo-configurations">
+    window.config = {"hostname":"kitz24.github.io","root":"/","language":"en"};
+    window.theme = {"articles":{"style":{"font_size":"16px","line_height":1.5,"image_border_radius":"14px","image_alignment":"center","image_caption":false,"link_icon":true,"delete_mask":false,"title_alignment":"left","headings_top_spacing":{"h1":"3.2rem","h2":"2.4rem","h3":"1.9rem","h4":"1.6rem","h5":"1.4rem","h6":"1.3rem"}},"word_count":{"enable":true,"count":true,"min2read":true},"author_label":{"enable":false,"auto":false,"list":[]},"code_block":{"copy":true,"style":"mac","highlight_theme":{"light":"github","dark":"vs2015"},"font":{"enable":false,"family":null,"url":null}},"toc":{"enable":true,"max_depth":3,"number":false,"expand":true,"init_open":true},"copyright":{"enable":false,"default":"cc_by_nc_sa"},"lazyload":true,"pangu_js":false,"recommendation":{"enable":false,"title":"推荐阅读","limit":3,"mobile_limit":2,"placeholder":"/images/wallhaven-wqery6-light.webp","skip_dirs":[]}},"colors":{"primary":"#cc99ff","secondary":null,"default_mode":"dark"},"global":{"fonts":{"chinese":{"enable":false,"family":null,"url":null},"english":{"enable":false,"family":null,"url":null},"title":{"enable":false,"family":null,"url":null}},"content_max_width":"1000px","sidebar_width":"210px","hover":{"shadow":true,"scale":false},"scroll_progress":{"bar":false,"percentage":true},"website_counter":{"url":"https://cn.vercount.one/js","enable":false,"site_pv":true,"site_uv":true,"post_pv":true},"single_page":true,"preloader":{"enable":true,"custom_message":null},"open_graph":{"enable":true,"image":"/images/redefine-og.webp","description":"Hexo Theme Redefine, Redefine Your Hexo Journey."},"google_analytics":{"enable":false,"id":null}},"home_banner":{"enable":true,"style":"fixed","image":{"light":"/image/backlight.jpg","dark":"/image/backdark.png"},"title":"K1tz's Blog","subtitle":{"text":["Hi there! :)","Member @teambi0s (Kochi)","Focusing on Reversing","Focusing on Android"],"hitokoto":{"enable":false,"show_author":false,"api":"https://v1.hitokoto.cn"},"typing_speed":100,"backing_speed":80,"starting_delay":500,"backing_delay":1500,"loop":true,"smart_backspace":true},"text_color":{"light":"#fff","dark":"#d1d1b6"},"text_style":{"title_size":"2.8rem","subtitle_size":"1.5rem","line_height":1.2},"custom_font":{"enable":false,"family":null,"url":null},"social_links":{"enable":true,"style":"center","links":{"github":"https://github.com/Kitz24","instagram":null,"zhihu":null,"twitter":null,"email":null},"qrs":{"weixin":null}}},"plugins":{"feed":{"enable":false},"aplayer":{"enable":false,"type":"fixed","audios":[{"name":null,"artist":null,"url":null,"cover":null,"lrc":null}]},"mermaid":{"enable":false,"version":"11.4.1"}},"version":"2.8.2","navbar":{"auto_hide":false,"color":{"left":"#f78736","right":"#367df7","transparency":35},"width":{"home":"1200px","pages":"1000px"},"links":{"Home":{"path":"/","icon":"fa-regular fa-house"}},"search":{"enable":false,"preload":true}},"page_templates":{"friends_column":2,"tags_style":"blur"},"home":{"sidebar":{"enable":true,"position":"left","first_item":"menu","announcement":"Thank you for visiting my Blog! I will post all my Articles here~","show_on_mobile":true,"links":null},"article_date_format":"auto","excerpt_length":200,"categories":{"enable":true,"limit":3},"tags":{"enable":true,"limit":3}},"footerStart":"2025/8/17 11:45:14"};
+    window.lang_ago = {"second":"%s seconds ago","minute":"%s minutes ago","hour":"%s hours ago","day":"%s days ago","week":"%s weeks ago","month":"%s months ago","year":"%s years ago"};
+    window.data = {"masonry":false};
+  </script>
+    
+    <!--- Fontawesome Part-->
+    
+<link rel="stylesheet" href="/fontawesome/fontawesome.min.css">
+
+    
+<link rel="stylesheet" href="/fontawesome/brands.min.css">
+
+    
+<link rel="stylesheet" href="/fontawesome/solid.min.css">
+
+    
+<link rel="stylesheet" href="/fontawesome/regular.min.css">
+
+    
+    
+    
+    
+</head>
+
+
+
+<body>
+	<div class="progress-bar-container">
+	
+
+	
+	<span class="pjax-progress-bar"></span>
+	<!--        <span class="swup-progress-icon">-->
+	<!--            <i class="fa-solid fa-circle-notch fa-spin"></i>-->
+	<!--        </span>-->
+	
+</div>
+
+<style>
+    :root {
+        --preloader-background-color: #fff;
+        --preloader-text-color: #000;
+    }
+
+    @media (prefers-color-scheme: dark) {
+        :root {
+            --preloader-background-color: #202124;
+            --preloader-text-color: #fff;
+        }
+    }
+
+    @media (prefers-color-scheme: light) {
+        :root {
+            --preloader-background-color: #fff;
+            --preloader-text-color: #000;
+        }
+    }
+
+    @media (max-width: 600px) {
+        .ml13 {
+            font-size: 2.6rem !important; /* Adjust this value as needed */
+        }
+    }
+
+    .preloader {
+        display: flex;
+        flex-direction: column;
+        gap: 1rem; /* Tailwind 'gap-4' is 1rem */
+        align-items: center;
+        justify-content: center;
+        position: fixed;
+        padding: 12px;
+        top: 0;
+        right: 0;
+        bottom: 0;
+        left: 0;
+        width: 100vw;
+        height: 100vh; /* 'h-screen' is 100% of the viewport height */
+        background-color: var(--preloader-background-color);
+        z-index: 1100; /* 'z-[1100]' sets the z-index */
+        transition: opacity 0.2s ease-in-out;
+    }
+
+    .ml13 {
+        font-size: 3.2rem;
+        /* text-transform: uppercase; */
+        color: var(--preloader-text-color);
+        letter-spacing: -1px;
+        font-weight: 500;
+        font-family: 'Chillax-Variable', sans-serif;
+        text-align: center;
+    }
+
+    .ml13 .word {
+        display: inline-flex;
+        flex-wrap: wrap;
+        white-space: nowrap;
+    }
+
+    .ml13 .letter {
+        display: inline-block;
+        line-height: 1em;
+    }
+</style>
+
+<div class="preloader">
+    <h2 class="ml13">
+        K1tz Blog
+    </h2>
+    <script>
+        var textWrapper = document.querySelector('.ml13');
+        // Split text into words
+        var words = textWrapper.textContent.trim().split(' ');
+
+        // Clear the existing content
+        textWrapper.innerHTML = '';
+
+        // Wrap each word and its letters in spans
+        words.forEach(function(word) {
+            var wordSpan = document.createElement('span');
+            wordSpan.classList.add('word');
+            wordSpan.innerHTML = word.replace(/\S/g, "<span class='letter'>$&</span>");
+            textWrapper.appendChild(wordSpan);
+            textWrapper.appendChild(document.createTextNode(' ')); // Add space between words
+        });
+
+        var animation = anime.timeline({ loop: true })
+            .add({
+                targets: '.ml13 .letter',
+                translateY: [20, 0],
+                translateZ: 0,
+                opacity: [0, 1],
+                filter: ['blur(5px)', 'blur(0px)'],
+                easing: "easeOutExpo",
+                duration: 1200,
+                delay: (el, i) => 300 + 20 * i,
+            })
+            .add({
+                targets: '.ml13 .letter',
+                translateY: [0, -20],
+                opacity: [1, 0],
+                filter: ['blur(0px)', 'blur(5px)'],
+                easing: "easeInExpo",
+                duration: 1000,
+                delay: (el, i) => 15 * i,
+                complete: function() {
+                    hidePreloader();
+                }
+            }, '-=700');
+
+
+        let themeStatus = JSON.parse(localStorage.getItem('REDEFINE-THEME-STATUS'))?.isDark;
+
+        // If the theme status is not found in local storage, check the preferred color scheme
+        if (themeStatus === undefined || themeStatus === null) {
+            if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                themeStatus = 'dark';
+            } else {
+                themeStatus = 'light';
+            }
+        }
+
+        // Now you can use the themeStatus variable in your code
+        if (themeStatus) {
+            document.documentElement.style.setProperty('--preloader-background-color', '#202124');
+            document.documentElement.style.setProperty('--preloader-text-color', '#fff');
+        } else {
+            document.documentElement.style.setProperty('--preloader-background-color', '#fff');
+            document.documentElement.style.setProperty('--preloader-text-color', '#000');
+        }
+
+        window.addEventListener('load', function () {
+            setTimeout(hidePreloader, 5000); // Call hidePreloader after 5000 milliseconds if not already called by animation
+        });
+
+        function hidePreloader() {
+            var preloader = document.querySelector('.preloader');
+            preloader.style.opacity = '0';
+            setTimeout(function () {
+                preloader.style.display = 'none';
+            }, 200);
+        }
+    </script>
+</div>
+
+<main class="page-container" id="swup">
+
+	
+
+	<div class="main-content-container flex flex-col justify-between min-h-dvh">
+		<div class="main-content-header">
+			<header class="navbar-container px-6 md:px-12">
+    <div class="navbar-content transition-navbar ">
+        <div class="left">
+            
+            <a class="logo-title" href="/">
+                
+                K1tz Blog
+                
+            </a>
+        </div>
+
+        <div class="right">
+            <!-- PC -->
+            <div class="desktop">
+                <ul class="navbar-list">
+                    
+                        
+                            
+
+                            <li class="navbar-item">
+                                <!-- Menu -->
+                                <a class=""
+                                   href="/"
+                                        >
+                                    <i class="fa-regular fa-house fa-fw"></i>
+                                    HOME
+                                    
+                                </a>
+
+                                <!-- Submenu -->
+                                
+                            </li>
+                    
+                    
+                </ul>
+            </div>
+            <!-- Mobile -->
+            <div class="mobile">
+                
+                <div class="icon-item navbar-bar">
+                    <div class="navbar-bar-middle"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Mobile sheet -->
+    <div class="navbar-drawer h-dvh w-full absolute top-0 left-0 bg-background-color flex flex-col justify-between">
+        <ul class="drawer-navbar-list flex flex-col px-4 justify-center items-start">
+            
+                
+                    
+
+                    <li class="drawer-navbar-item text-base my-1.5 flex flex-col w-full">
+                        
+                        <a class="py-1.5 px-2 flex flex-row items-center justify-between gap-1 hover:!text-primary active:!text-primary text-2xl font-semibold group border-b border-border-color hover:border-primary w-full "
+                           href="/"
+                        >
+                            <span>
+                                HOME
+                            </span>
+                            
+                                <i class="fa-regular fa-house fa-sm fa-fw"></i>
+                            
+                        </a>
+                        
+
+                        
+                    </li>
+            
+
+            
+            
+        </ul>
+
+        <div class="statistics flex justify-around my-2.5">
+    <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/tags">
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">0</div>
+        <div class="label text-third-text-color text-sm">Tags</div>
+    </a>
+    <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/categories">
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">0</div>
+        <div class="label text-third-text-color text-sm">Categories</div>
+    </a>
+    <a class="item tag-count-item flex flex-col justify-center items-center w-20" href="/archives">
+        <div class="number text-2xl sm:text-xl text-second-text-color font-semibold">2</div>
+        <div class="label text-third-text-color text-sm">Posts</div>
+    </a>
+</div>
+    </div>
+
+    <div class="window-mask"></div>
+
+</header>
+
+
+		</div>
+
+		<div class="main-content-body transition-fade-up">
+			
+
+			<div class="main-content">
+				<div class="post-page-container flex relative justify-between box-border w-full h-full">
+	<div class="article-content-container">
+
+		<div class="article-title relative w-full">
+			
+			<div class="w-full flex items-center pt-6 justify-start">
+				<h1 class="article-title-regular text-second-text-color tracking-tight text-4xl md:text-6xl font-semibold px-2 sm:px-6 md:px-8 py-3">TUCTF 2024 | Silly Cloud</h1>
+			</div>
+			
+		</div>
+
+		
+		<div class="article-header flex flex-row gap-2 items-center px-2 sm:px-6 md:px-8">
+			<div class="avatar w-[46px] h-[46px] flex-shrink-0 rounded-medium border border-border-color p-[1px]">
+				<img src="/image/fav.jpg">
+			</div>
+			<div class="info flex flex-col justify-between">
+				<div class="author flex items-center">
+					<span class="name text-default-text-color text-lg font-semibold">K1tz</span>
+					
+				</div>
+				<div class="meta-info">
+					<div class="article-meta-info">
+    <span class="article-date article-meta-item">
+        <i class="fa-regular fa-pen-fancy"></i>&nbsp;
+        <span class="desktop">2025-02-15 05:34:57</span>
+        <span class="mobile">2025-02-15 05:34:57</span>
+        <span class="hover-info">Created</span>
+    </span>
+    
+        <span class="article-date article-meta-item">
+            <i class="fa-regular fa-wrench"></i>&nbsp;
+            <span class="desktop">2025-02-23 10:59:46</span>
+            <span class="mobile">2025-02-23 10:59:46</span>
+            <span class="hover-info">Updated</span>
+        </span>
+    
+
+    
+    
+
+    
+    
+    
+    
+</div>
+
+				</div>
+			</div>
+		</div>
+		
+
+		
+
+
+		<div class="article-content markdown-body px-2 sm:px-6 md:px-8 pb-8">
+			<h1 id="Krishna-Roop-Pillai"><a href="#Krishna-Roop-Pillai" class="headerlink" title="Krishna Roop Pillai"></a>Krishna Roop Pillai</h1><p><strong>Email:</strong> <a class="link"   href="mailto:&#x6b;&#x72;&#105;&#115;&#104;&#110;&#97;&#x72;&#111;&#111;&#x70;&#48;&#x37;&#x31;&#48;&#64;&#103;&#109;&#x61;&#105;&#x6c;&#46;&#99;&#111;&#x6d;" >krishnaroop0710@gmail.com<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a><br><strong>LinkedIn:</strong> <a class="link"   target="_blank" rel="noopener" href="https://www.linkedin.com/in/krishnaroop-pillai-b2861a236/" >Krishna Roop Pillai<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a></p>
+<hr>
+<h2 id="Career-Aspirations"><a href="#Career-Aspirations" class="headerlink" title="Career Aspirations"></a>Career Aspirations</h2><p>I aspire to work in an environment where my skills can benefit individuals, committees, or society as a whole, especially in the fields of <strong>Mobile Development</strong>, <strong>Cybersecurity</strong>, and <strong>Software Development</strong>. I am passionate about conquering challenges and excelling in these domains.</p>
+<hr>
+<h2 id="Technical-Skills"><a href="#Technical-Skills" class="headerlink" title="Technical Skills"></a>Technical Skills</h2><h3 id="Computer-Software-Tools"><a href="#Computer-Software-Tools" class="headerlink" title="Computer &amp; Software Tools"></a>Computer &amp; Software Tools</h3><ul>
+<li><strong>Operating Systems &amp; Suites:</strong> Linux, Windows, MS Suite (Word, Excel, PowerPoint, Outlook), OneDrive</li>
+<li><strong>Productivity &amp; Design:</strong> LibreOffice, Adobe Acrobat, Davinci Resolve, Microsoft Teams, VPN, AWS</li>
+</ul>
+<h3 id="Interpersonal-Skills"><a href="#Interpersonal-Skills" class="headerlink" title="Interpersonal Skills"></a>Interpersonal Skills</h3><ul>
+<li>Clarity, Engagement, Adaptability, Flexibility, Public Speaking, Feedback Integration, Stress Management</li>
+</ul>
+<h3 id="Programming-Markup-Languages"><a href="#Programming-Markup-Languages" class="headerlink" title="Programming &amp; Markup Languages"></a>Programming &amp; Markup Languages</h3><ul>
+<li><strong>Markup &amp; Scripting:</strong> XML, HTML, CSS, Bash</li>
+<li><strong>Programming Languages:</strong> Kotlin, Python, Java, C</li>
+<li><strong>Web &amp; App Development:</strong> JavaScript, Node.js, ReactJs, Flutter, Dart, npm</li>
+<li><strong>Database &amp; Tools:</strong> MySQL, Oracle</li>
+<li><strong>Other Tools:</strong> GDB, Ghidra</li>
+</ul>
+<h3 id="Languages-Known-Spoken"><a href="#Languages-Known-Spoken" class="headerlink" title="Languages Known (Spoken)"></a>Languages Known (Spoken)</h3><ul>
+<li>English, Hindi, Malayalam</li>
+</ul>
+<hr>
+<h2 id="Education"><a href="#Education" class="headerlink" title="Education"></a>Education</h2><h3 id="Integrated-BCA-MCA-Master-of-Computer-Applications"><a href="#Integrated-BCA-MCA-Master-of-Computer-Applications" class="headerlink" title="Integrated BCA-MCA (Master of Computer Applications)"></a>Integrated BCA-MCA (Master of Computer Applications)</h3><ul>
+<li><strong>Institution:</strong> Amrita Vishwa Vidyapeetham, Kochi  </li>
+<li><strong>Duration:</strong> 2021 - 2026 (Ongoing)  </li>
+<li><strong>Minor:</strong> Mathematics Core  </li>
+<li><strong>CGPA:</strong> 8.2</li>
+</ul>
+<h3 id="Senior-Secondary-Education-CBSE"><a href="#Senior-Secondary-Education-CBSE" class="headerlink" title="Senior Secondary Education (CBSE)"></a>Senior Secondary Education (CBSE)</h3><ul>
+<li><strong>Institution:</strong> Kendriya Vidyalaya No-2 Naval Base, Kochi  </li>
+<li><strong>Year:</strong> 2021  </li>
+<li><strong>Major:</strong> Computer Science  </li>
+<li><strong>CGPA:</strong> 8.8</li>
+</ul>
+<h3 id="Secondary-School-CBSE"><a href="#Secondary-School-CBSE" class="headerlink" title="Secondary School (CBSE)"></a>Secondary School (CBSE)</h3><ul>
+<li><strong>Institution:</strong> Kendriya Vidyalaya No-2 Naval Base, Kochi  </li>
+<li><strong>Year:</strong> 2019  </li>
+<li><strong>CGPA:</strong> 8.9</li>
+</ul>
+<hr>
+<h2 id="Workshops-Attended"><a href="#Workshops-Attended" class="headerlink" title="Workshops Attended"></a>Workshops Attended</h2><h3 id="3-Day-Cybersecurity-Workshop-Amrita-Vishwa-Vidyapeetham-Kochi"><a href="#3-Day-Cybersecurity-Workshop-Amrita-Vishwa-Vidyapeetham-Kochi" class="headerlink" title="3-Day Cybersecurity Workshop, Amrita Vishwa Vidyapeetham, Kochi"></a>3-Day Cybersecurity Workshop, Amrita Vishwa Vidyapeetham, Kochi</h3><ul>
+<li><strong>Role:</strong> Speaker (One of the four main speakers)  </li>
+<li><strong>Date:</strong> 20 March 2024  </li>
+<li><strong>Overview:</strong> Introduced over 100 attendees to Cybersecurity, covering topics such as XSS Attacks, SQL Injections, and Web Exploitation.</li>
+</ul>
+<hr>
+<h2 id="Certifications"><a href="#Certifications" class="headerlink" title="Certifications"></a>Certifications</h2><ul>
+<li><strong>Basics of Python</strong> – Infosys (17 August 2024)</li>
+<li><strong>Python Programming Advanced</strong> – Infosys (16 August 2024)</li>
+<li><strong>Database &amp; SQL</strong> – Infosys (1 September 2024)</li>
+</ul>
+<hr>
+<h2 id="Achievements"><a href="#Achievements" class="headerlink" title="Achievements"></a>Achievements</h2><ul>
+<li><strong>2nd Prize</strong> in English Olympiad  </li>
+<li><strong>3rd Prize</strong> in Web Development Competition</li>
+</ul>
+<hr>
+<h2 id="Extracurricular-Activities"><a href="#Extracurricular-Activities" class="headerlink" title="Extracurricular Activities"></a>Extracurricular Activities</h2><ul>
+<li>Playing Guitar (5 years)</li>
+<li>Learned Carnatic Music (1 year)</li>
+</ul>
+<hr>
+<h2 id="Hobbies-Interests"><a href="#Hobbies-Interests" class="headerlink" title="Hobbies &amp; Interests"></a>Hobbies &amp; Interests</h2><ul>
+<li>Playing Chess</li>
+<li>Listening to Music</li>
+<li>Reading Story Books</li>
+<li>Watching Movies</li>
+</ul>
+<hr>
+<h2 id="Personal-Details"><a href="#Personal-Details" class="headerlink" title="Personal Details"></a>Personal Details</h2><ul>
+<li><strong>Location:</strong> 580A, Aroor Gram Panchayat, Alappuzha, Kerala, India  </li>
+<li><strong>Passport Validity:</strong> Up to 2034</li>
+</ul>
+<hr>
+<h2 id="Projects"><a href="#Projects" class="headerlink" title="Projects"></a>Projects</h2><h3 id="Vocabulary-Android-App"><a href="#Vocabulary-Android-App" class="headerlink" title="Vocabulary Android App"></a>Vocabulary Android App</h3><ul>
+<li><strong>Duration:</strong> April 2024 – May 2024  </li>
+<li><strong>Aim:</strong> Create an Android application that stores and memorizes new words.  </li>
+<li><strong>Tools Used:</strong>  <ul>
+<li><strong>Frontend:</strong> Flutter, XML  </li>
+<li><strong>Backend:</strong> MySQL</li>
+</ul>
+</li>
+<li><strong>Features:</strong>  <ul>
+<li>Search for word meanings and store them  </li>
+<li>Reminders for learned words using a random word feature</li>
+</ul>
+</li>
+<li><strong>Link:</strong> <a class="link"   target="_blank" rel="noopener" href="https://bit.ly/3YSQFxp" >Vocabulary Android App<i class="fa-solid fa-arrow-up-right ml-[0.2em] font-light align-text-top text-[0.7em] link-icon"></i></a></li>
+</ul>
+<hr>
+<h3 id="Vulnerability-Scanning-Web-App"><a href="#Vulnerability-Scanning-Web-App" class="headerlink" title="Vulnerability Scanning Web App"></a>Vulnerability Scanning Web App</h3><ul>
+<li><strong>Aim:</strong> Develop a web application to scan network vulnerabilities.  </li>
+<li><strong>Tools Used:</strong>  <ul>
+<li><strong>Frontend:</strong> HTML, CSS, JavaScript  </li>
+<li><strong>Backend:</strong> Python, Flask, Apache, MySQL, Nmap</li>
+</ul>
+</li>
+<li><strong>Functionalities:</strong>  <ul>
+<li><strong>Registered Users:</strong> Scan devices for vulnerabilities and receive guidance on remediation.  </li>
+<li><strong>Unregistered Users:</strong> Browse website features.  </li>
+<li><strong>Admin:</strong> Manage the vulnerability database.</li>
+</ul>
+</li>
+<li><strong>Duration:</strong> 1 month  </li>
+<li><strong>Team Size:</strong> 3 members</li>
+</ul>
+<hr>
+<h3 id="Kitchen-E-Commerce-Website"><a href="#Kitchen-E-Commerce-Website" class="headerlink" title="Kitchen E-Commerce Website"></a>Kitchen E-Commerce Website</h3><ul>
+<li><strong>Aim:</strong> Develop a web application for Amaris Kitchen Stores.  </li>
+<li><strong>Tools Used:</strong>  <ul>
+<li><strong>Frontend:</strong> HTML, CSS, JavaScript, ReactJs, npm, Node.js  </li>
+<li><strong>Backend:</strong> Supabase, PostgreSQL</li>
+</ul>
+</li>
+<li><strong>Functionalities:</strong>  <ul>
+<li><strong>Registered Users:</strong> Browse products, add to cart, checkout, and place orders.  </li>
+<li><strong>Unregistered Users:</strong> Browse product collections.  </li>
+<li><strong>Admin:</strong> Manage product database.</li>
+</ul>
+</li>
+<li><strong>Duration:</strong> 2 months  </li>
+<li><strong>Team Size:</strong> 2 members</li>
+</ul>
+
+		</div>
+
+		
+
+		
+
+		
+
+		
+		<div class="article-nav my-8 flex justify-between items-center px-2 sm:px-6 md:px-8">
+			
+			<div class="article-prev border-border-color shadow-redefine-flat shadow-shadow-color-2 rounded-medium px-4 py-2 hover:shadow-redefine-flat-hover hover:shadow-shadow-color-2">
+				<a class="prev" rel="prev" href="/2025/02/15/HackerOps/">
+					<span class="left arrow-icon flex justify-center items-center">
+						<i class="fa-solid fa-chevron-left"></i>
+					</span>
+					<span class="title flex justify-center items-center">
+						<span class="post-nav-title-item">TUCTF 2024 | Silly Cloud</span>
+						<span class="post-nav-item">Prev posts</span>
+					</span>
+				</a>
+			</div>
+			
+			
+		</div>
+		
+
+
+		
+	</div>
+
+	
+	<div class="toc-content-container">
+		<div class="post-toc-wrap">
+	<div class="post-toc">
+		<div class="toc-title">On this page</div>
+		<div class="page-title">TUCTF 2024 | Silly Cloud</div>
+		<ol class="nav"><li class="nav-item nav-level-1"><a class="nav-link" href="#Krishna-Roop-Pillai"><span class="nav-text">Krishna Roop Pillai</span></a><ol class="nav-child"><li class="nav-item nav-level-2"><a class="nav-link" href="#Career-Aspirations"><span class="nav-text">Career Aspirations</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Technical-Skills"><span class="nav-text">Technical Skills</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Computer-Software-Tools"><span class="nav-text">Computer &amp; Software Tools</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Interpersonal-Skills"><span class="nav-text">Interpersonal Skills</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Programming-Markup-Languages"><span class="nav-text">Programming &amp; Markup Languages</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Languages-Known-Spoken"><span class="nav-text">Languages Known (Spoken)</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Education"><span class="nav-text">Education</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Integrated-BCA-MCA-Master-of-Computer-Applications"><span class="nav-text">Integrated BCA-MCA (Master of Computer Applications)</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Senior-Secondary-Education-CBSE"><span class="nav-text">Senior Secondary Education (CBSE)</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Secondary-School-CBSE"><span class="nav-text">Secondary School (CBSE)</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Workshops-Attended"><span class="nav-text">Workshops Attended</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#3-Day-Cybersecurity-Workshop-Amrita-Vishwa-Vidyapeetham-Kochi"><span class="nav-text">3-Day Cybersecurity Workshop, Amrita Vishwa Vidyapeetham, Kochi</span></a></li></ol></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Certifications"><span class="nav-text">Certifications</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Achievements"><span class="nav-text">Achievements</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Extracurricular-Activities"><span class="nav-text">Extracurricular Activities</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Hobbies-Interests"><span class="nav-text">Hobbies &amp; Interests</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Personal-Details"><span class="nav-text">Personal Details</span></a></li><li class="nav-item nav-level-2"><a class="nav-link" href="#Projects"><span class="nav-text">Projects</span></a><ol class="nav-child"><li class="nav-item nav-level-3"><a class="nav-link" href="#Vocabulary-Android-App"><span class="nav-text">Vocabulary Android App</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Vulnerability-Scanning-Web-App"><span class="nav-text">Vulnerability Scanning Web App</span></a></li><li class="nav-item nav-level-3"><a class="nav-link" href="#Kitchen-E-Commerce-Website"><span class="nav-text">Kitchen E-Commerce Website</span></a></li></ol></li></ol></li></ol>
+
+	</div>
+</div>
+	</div>
+	
+</div>
+			</div>
+
+			
+		</div>
+
+		<div class="main-content-footer">
+			<footer class="footer mt-5 py-5 h-auto text-base text-third-text-color relative border-t-2 border-t-border-color">
+    <div class="info-container py-3 text-center">
+        
+        <div class="text-center">
+            &copy;
+            
+              <span>2025</span>
+              -
+            
+            2025&nbsp;&nbsp;<i class="fa-solid fa-heart fa-beat" style="--fa-animation-duration: 0.5s; color: #f54545"></i>&nbsp;&nbsp;<a href="/">K1tz</a>
+            
+        </div>
+        
+        <div class="relative text-center lg:absolute lg:left-[20px] lg:top-1/2 lg:-translate-y-1/2 lg:text-left">
+            <span class="lg:block text-sm">POWERED BY <?xml version="1.0" encoding="utf-8"?><!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 1.1//EN" "http://www.w3.org/Graphics/SVG/1.1/DTD/svg11.dtd"><svg class="relative top-[2px] inline-block align-baseline" version="1.1" id="圖層_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px" width="1rem" height="1rem" viewBox="0 0 512 512" enable-background="new 0 0 512 512" xml:space="preserve"><path fill="#0E83CD" d="M256.4,25.8l-200,115.5L56,371.5l199.6,114.7l200-115.5l0.4-230.2L256.4,25.8z M349,354.6l-18.4,10.7l-18.6-11V275H200v79.6l-18.4,10.7l-18.6-11v-197l18.5-10.6l18.5,10.8V237h112v-79.6l18.5-10.6l18.5,10.8V354.6z"/></svg><a target="_blank" class="text-base" href="https://hexo.io">Hexo</a></span>
+            <span class="text-sm lg:block">THEME&nbsp;<a class="text-base" target="_blank" href="https://github.com/EvanNotFound/hexo-theme-redefine">Redefine v2.8.2</a></span>
+        </div>
+        
+        
+        
+        
+        
+    </div>  
+</footer>
+		</div>
+	</div>
+
+	
+	<div class="post-tools">
+		<div class="post-tools-container">
+	<ul class="article-tools-list">
+		<!-- TOC aside toggle -->
+		
+		<li class="right-bottom-tools page-aside-toggle">
+			<i class="fa-regular fa-outdent"></i>
+		</li>
+		
+
+		<!-- go comment -->
+		
+	</ul>
+</div>
+	</div>
+	
+
+	<div class="right-side-tools-container">
+		<div class="side-tools-container">
+	<ul class="hidden-tools-list">
+		<li class="right-bottom-tools tool-font-adjust-plus flex justify-center items-center">
+			<i class="fa-regular fa-magnifying-glass-plus"></i>
+		</li>
+
+		<li class="right-bottom-tools tool-font-adjust-minus flex justify-center items-center">
+			<i class="fa-regular fa-magnifying-glass-minus"></i>
+		</li>
+
+		<li class="right-bottom-tools tool-dark-light-toggle flex justify-center items-center">
+			<i class="fa-regular fa-moon"></i>
+		</li>
+
+		<!-- rss -->
+		
+
+		
+
+		<li class="right-bottom-tools tool-scroll-to-bottom flex justify-center items-center">
+			<i class="fa-regular fa-arrow-down"></i>
+		</li>
+	</ul>
+
+	<ul class="visible-tools-list">
+		<li class="right-bottom-tools toggle-tools-list flex justify-center items-center">
+			<i class="fa-regular fa-cog fa-spin"></i>
+		</li>
+		
+		<li class="right-bottom-tools tool-scroll-to-top flex justify-center items-center">
+			<i class="arrow-up fas fa-arrow-up"></i>
+			<span class="percent"></span>
+		</li>
+		
+		
+	</ul>
+</div>
+	</div>
+
+	<div class="image-viewer-container">
+	<img src="">
+</div>
+
+	
+
+</main>
+
+
+
+<script src="/js/build/libs/Swup.min.js"></script>
+
+<script src="/js/build/libs/SwupSlideTheme.min.js"></script>
+
+<script src="/js/build/libs/SwupScriptsPlugin.min.js"></script>
+
+<script src="/js/build/libs/SwupProgressPlugin.min.js"></script>
+
+<script src="/js/build/libs/SwupScrollPlugin.min.js"></script>
+
+<script src="/js/build/libs/SwupPreloadPlugin.min.js"></script>
+
+<script>
+    const swup = new Swup({
+        plugins: [
+            new SwupScriptsPlugin({
+                optin: true,
+            }),
+            new SwupProgressPlugin(),
+            new SwupScrollPlugin({
+                offset: 80,
+            }),
+            new SwupSlideTheme({
+                mainElement: ".main-content-body",
+            }),
+            new SwupPreloadPlugin(),
+        ],
+        containers: ["#swup"],
+    });
+</script>
+
+
+
+
+	
+<script src="/js/build/tools/imageViewer.js" type="module"></script>
+
+<script src="/js/build/utils.js" type="module"></script>
+
+<script src="/js/build/main.js" type="module"></script>
+
+<script src="/js/build/layouts/navbarShrink.js" type="module"></script>
+
+<script src="/js/build/tools/scrollTopBottom.js" type="module"></script>
+
+<script src="/js/build/tools/lightDarkSwitch.js" type="module"></script>
+
+<script src="/js/build/layouts/categoryList.js" type="module"></script>
+
+
+
+
+
+    
+<script src="/js/build/tools/codeBlock.js" type="module"></script>
+
+
+
+
+    
+<script src="/js/build/layouts/lazyload.js" type="module"></script>
+
+
+
+
+
+
+  
+<script src="/js/build/libs/Typed.min.js"></script>
+
+  
+<script src="/js/build/plugins/typed.js" type="module"></script>
+
+
+
+
+
+
+
+
+
+
+
+    
+<script src="/js/build/tools/tocToggle.js" type="module" data-swup-reload-script=""></script>
+
+<script src="/js/build/layouts/toc.js" type="module" data-swup-reload-script=""></script>
+
+<script src="/js/build/plugins/tabs.js" type="module" data-swup-reload-script=""></script>
+
+
+
+
+<script src="/js/build/libs/moment-with-locales.min.js" data-swup-reload-script=""></script>
+
+
+<script src="/js/build/layouts/essays.js" type="module" data-swup-reload-script=""></script>
+
+
+
+
+
+	
+</body>
+
+</html>
